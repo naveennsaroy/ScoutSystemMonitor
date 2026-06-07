@@ -68,6 +68,7 @@ The solution follows a combination of:
 
 ## Project Structure
 
+```text
 ScoutMonitor
 │
 ├── Program.cs
@@ -100,7 +101,6 @@ ScoutMonitor
 │   └── ApiPlugins.cs
 │
 └── ScoutMonitor.Tests
-    │
     ├── MonitoringServiceTests.cs
     ├── MetricsCollectorFactoryTests.cs
     ├── FileLoggerPluginTests.cs
@@ -111,6 +111,7 @@ ScoutMonitor
     │
     └── HelperMethods
         └── TestConfigurationFactory.cs
+```
 ---
 
 ## Build Instructions
