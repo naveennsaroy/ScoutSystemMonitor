@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ScoutMonitor.Tests/ScoutMonitor.Tests.csproj" />
+  <Project Path="ScoutMonitor/ScoutMonitor.csproj" />
+</Solution>
